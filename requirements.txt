@@ -1,0 +1,13 @@
+ollama>=0.3.0
+faster-whisper>=1.0.3
+sounddevice>=0.4.6
+numpy>=1.24
+edge-tts>=6.1.10
+pygame>=2.5.0
+pyautogui>=0.9.54
+psutil>=5.9.0
+yt-dlp>=2024.5.27
+pynput>=1.7.6
+customtkinter>=5.2.0
+# Opcional, solo para build.bat (generar Jarvis.exe). No se importa en runtime.
+# pyinstaller>=6.0
